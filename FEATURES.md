@@ -1,5 +1,5 @@
 # UMVC3 BK: features
-Everything in version **1.2.0**. You need Ultimate Marvel vs. Capcom 3 on Steam.
+Everything in version **1.2.1**. You need Ultimate Marvel vs. Capcom 3 on Steam.
 
 ## At a glance
 - ⚡ **[Netcode and performance](#-netcode-and-performance):** Rollback netcode, connection, performance and picture
@@ -41,9 +41,9 @@ How your matches feel: rollback, input delay, connection and frame timing.
 
 - **PC grade:** a 90-second test grades your PC from A to F for online play and picks your Early Present setting. Ranked needs a D or better
 - **Rollbacks use less CPU time**, which helps slower PCs
-- **Smooth on G-Sync and FreeSync screens**, with less lag on 60 Hz screens
+- **Smooth on G-Sync and FreeSync screens and in a window**, with less lag on 60 Hz screens
 - **DirectX 11** shows the picture in a window, with DirectX 9 for PCs that need it
-- **Borderless fullscreen** with instant alt-tab
+- **Borderless fullscreen** with instant alt-tab, on any screen
 - **Vsync** on or off
 
 </details>
@@ -317,6 +317,7 @@ Your profile and controls, the launcher, and help when something goes wrong.
 - **Steam Deck, SteamOS and Linux** setup
 - **Updates itself** when you open the launcher (the ASI-Loader zip is updated by hand)
 - **Sets the graphics options the mod needs:** effects low and anti-aliasing off. Your texture quality and screen settings stay as they are
+- **SCREEN setting:** choose which screen the game opens on
 - **Public tests:** try the next version from its own row, without losing the released one
 - **Brings over an old BK4RB install:** profile, buttons, ranked login and replays
 - **Your game files are never changed**, and the mod contains no Capcom code
