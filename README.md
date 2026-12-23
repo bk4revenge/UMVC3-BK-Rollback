@@ -11,6 +11,17 @@ from your installed game while it runs, on your PC. Anything it makes from the g
 cache) stays on your PC and is never shared. Third-party parts: GGPO (MIT), capstone (BSD), Ultimate ASI
 Loader (MIT, ASI-Loader zip only), Exo 2 and Bangers fonts (SIL OFL) - licences in `BK4RB\licenses`.
 
+## Features
+The full list for 1.2.0 is in **[FEATURES.md](FEATURES.md)**.
+
+- ⚡ **[Netcode and performance](FEATURES.md#-netcode-and-performance):** Rollback netcode, connection, performance and picture
+- 🎮 **[Play online](FEATURES.md#-play-online):** Quick Match, ranked, lobbies, online training
+- 🃏 **[Game modes](FEATURES.md#-game-modes):** Doomsday, Ratio, Heroes and Heralds
+- 🧩 **[Community Edition and Super UMvC3](FEATURES.md#-community-edition-and-super-umvc3):** 89 extra characters, and a Super version of all 50 originals
+- 🥋 **[Training](FEATURES.md#-training):** What you see, the dummy, incoming, states and recording, gauges and options
+- 🎬 **[Watch and learn](FEATURES.md#-watch-and-learn):** Spectating, replays
+- 🚀 **[Setup and support](FEATURES.md#-setup-and-support):** Profile, menus and controls, launcher and install, help and bug reports
+
 ## Download ([latest release](../../releases/latest))
 
 | Download | How |
