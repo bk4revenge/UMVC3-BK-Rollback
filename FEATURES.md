@@ -109,7 +109,7 @@ Extra rules for your room, on top of the normal game.
 <summary><b>Picking a mode</b></summary>
 
 The host picks two things in ROOM SETTINGS:
-- **GAME VERSION:** Normal, Community Edition 1.24, Super UMvC3 v1.05 or Doomsday
+- **GAME VERSION:** Normal, Community Edition, Super UMvC3 or Doomsday
 - **MODE:** None, Ratio (on the normal game) or Heroes and Heralds (on any game version)
 
 Doomsday, Ratio, and Heroes and Heralds are special events: you can pick them while they're switched on for everyone.
@@ -153,14 +153,14 @@ Doomsday, Ratio, and Heroes and Heralds are special events: you can pick them wh
 Two big character mods by other creators, playable online with rollback.
 
 <details>
-<summary><b>Community Edition 1.24</b></summary>
+<summary><b>Community Edition</b></summary>
 
 The HAVENGERS Tournament Build, the version used on stream.
 - **89 extra characters** next to the original 50, each with their own moves
-- **New in 1.24:** Heisenberg, Sagat, Mei Ling and Gene, plus updates to many others
+- **Recent additions:** Heisenberg, Sagat, Mei Ling and Gene, plus updates to many others
 - **More colours:** 20 for the original characters, and up to 50 for some of the new ones
 - **Its own stages, music and menu art**, with themes for the new characters
-- **Get it:** download the HAVENGERS Tournament Build 1.24 ZIP (8.5 GB) from the Community Edition team, then use MODS > INSTALL FROM ZIP in the launcher. Their other download, the plain Community Edition Build, isn't supported
+- **Get it:** download the newest HAVENGERS Tournament Build ZIP (about 9 GB) from the [HAVENGERS Discord](https://discord.gg/HAVENGERS), then use MODS > INSTALL FROM ZIP in the launcher. Their other download, the plain Community Edition Build, isn't supported
 
 </details>
 
@@ -174,7 +174,7 @@ The HAVENGERS Tournament Build, the version used on stream.
 </details>
 
 <details>
-<summary><b>Super UMvC3 v1.05</b></summary>
+<summary><b>Super UMvC3</b></summary>
 
 Made by Amongst Shadows. A Super version of all 50 characters, built to take on the strongest teams in the game.
 - **Only buffs:** compared with the normal game, nobody gets weaker, and most of your usual combos still work
@@ -183,7 +183,7 @@ Made by Amongst Shadows. A Super version of all 50 characters, built to take on 
 - **Faster:** quicker walking and dashing, and less recovery on normals, throws, tag-ins and snap backs
 - **Safer level 3s:** nearly all of them are fully invincible
 - **Same character select:** each Super character takes the original's place, so your quick teams work too
-- **Get it:** MODS > DOWNLOAD in the launcher (about 1.7 GB, hosted with Amongst Shadows' permission), or INSTALL FROM ZIP
+- **Get it:** MODS > DOWNLOAD in the launcher (about 2 GB, hosted with Amongst Shadows' permission), or MODS > INSTALL FROM ZIP with the full ZIP from [its Nexus page](https://www.nexusmods.com/ultimatemarvelvscapcom3/mods/383?tab=files)
 
 </details>
 
@@ -194,7 +194,7 @@ Made by Amongst Shadows. A Super version of all 50 characters, built to take on 
 - **Where you can play them:** lobbies, training, online training, spectating and replays. Everyone needs the same one installed. Ranked and Player Match use the normal game
 - **Checked before you play:** every file is compared with the supported version, so everyone in a room has the same one
 - **MODS page in the launcher:** shows the version you have and the newest one
-- **Small downloads for updates:** going from Super UMvC3 v1.04 to v1.05 is about 30 MB, and a download carries on if it's interrupted
+- **Small downloads for updates:** a new Super UMvC3 only downloads the files that changed, and a download carries on if it's interrupted
 - **Patches without a BK update:** small Community Edition and Super UMvC3 patches can be switched on from our server
 
 </details>
