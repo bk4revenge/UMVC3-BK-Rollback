@@ -1,10 +1,10 @@
 # UMVC3 BK: features
-Everything in version **1.2.1**. You need Ultimate Marvel vs. Capcom 3 on Steam.
+Everything in version **1.2.3**. You need Ultimate Marvel vs. Capcom 3 on Steam.
 
 ## At a glance
 - ⚡ **[Netcode and performance](#-netcode-and-performance):** Rollback netcode, connection, performance and picture
 - 🎮 **[Play online](#-play-online):** Quick Match, ranked, lobbies, online training
-- 🃏 **[Game modes](#-game-modes):** Doomsday, Ratio, Heroes and Heralds
+- 🃏 **[Game modes](#-game-modes):** Scramble (online 2 v 2), Doomsday, Ratio, Heroes and Heralds
 - 🧩 **[Community Edition and Super UMvC3](#-community-edition-and-super-umvc3):** 89 extra characters, and a Super version of all 50 originals
 - 🥋 **[Training](#-training):** What you see, the dummy, incoming, states and recording, gauges and options
 - 🎬 **[Watch and learn](#-watch-and-learn):** Spectating, replays
@@ -110,9 +110,23 @@ Extra rules for your room, on top of the normal game.
 
 The host picks two things in ROOM SETTINGS:
 - **GAME VERSION:** Normal, Community Edition, Super UMvC3 or Doomsday
-- **MODE:** None, Ratio (on the normal game) or Heroes and Heralds (on any game version)
+- **MODE:** None, Ratio (on the normal game), Heroes and Heralds (on any game version) or Scramble (on Normal, Community Edition or Super UMvC3)
 
-Doomsday, Ratio, and Heroes and Heralds are special events: you can pick them while they're switched on for everyone.
+Scramble, Doomsday, Ratio, and Heroes and Heralds are special events: you can pick them while they're switched on for everyone.
+
+</details>
+
+<details>
+<summary><b>Scramble (2 v 2)</b></summary>
+
+Online 2 v 2 for four players on four PCs, with all four characters on screen at once. A holiday mode made for fun, so expect some issues and crashes.
+- **One character each**, with your own full health bar. Your team shares the meter and X-Factor
+- **Everyone picks at the same time.** Teammates can pick the same character, just not in the same colour
+- **Vote for the stage:** the most votes win, and a tie is drawn at random
+- **You face the nearest opponent.** Press an assist button to switch to the other one
+- **No assists or tags:** team aerial combos, delayed hyper combos and team hyper combos are off
+- **Sit on a side** in the room, see everyone's ping, and ready up. If one player leaves, the match ends for everyone
+- **Watch and save replays**, as in any other room
 
 </details>
 
