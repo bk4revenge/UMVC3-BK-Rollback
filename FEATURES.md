@@ -1,5 +1,5 @@
 # UMVC3 BK: features
-Everything in version **1.2.3**. You need Ultimate Marvel vs. Capcom 3 on Steam.
+Everything in version **1.2.5**. You need Ultimate Marvel vs. Capcom 3 on Steam.
 
 ## At a glance
 - ⚡ **[Netcode and performance](#-netcode-and-performance):** Rollback netcode, connection, performance and picture
