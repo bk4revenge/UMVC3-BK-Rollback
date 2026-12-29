@@ -120,12 +120,15 @@ Scramble, Doomsday, Ratio, and Heroes and Heralds are special events: you can pi
 <summary><b>Scramble (2 v 2)</b></summary>
 
 Online 2 v 2 for four players on four PCs, with all four characters on screen at once. A holiday mode made for fun, so expect some issues and crashes.
-- **One character each**, with your own full health bar. Your team shares the meter and X-Factor
+- **One character each**, with your own full health bar. Your team shares the meter
+- **X-Factor levels:** level 1 while both of you are standing, level 2 for the last one. One per team, and either player can use it
+- **Made for four:** damage is lower, and only the fighters in a hit stop
 - **Everyone picks at the same time.** Teammates can pick the same character, just not in the same colour
 - **Vote for the stage:** the most votes win, and a tie is drawn at random
-- **You face the nearest opponent.** Press an assist button to switch to the other one
+- **You lock onto one opponent automatically:** the nearest one, the one you're hitting, or the one who hit you. It never changes while you're blocking. You block away from the one you're locked onto
 - **No assists or tags:** team aerial combos, delayed hyper combos and team hyper combos are off
-- **Sit on a side** in the room, see everyone's ping, and ready up. If one player leaves, the match ends for everyone
+- **Sit on a side** in the room and see everyone's ping. When all four seats are taken, pick your own input delay and ready up. If one player leaves, the match ends for everyone
+- **Pick again after every game:** you go straight back to the character select
 - **Watch and save replays**, as in any other room
 
 </details>
